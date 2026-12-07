@@ -163,3 +163,18 @@ configura `FRONTEND_ORIGIN` en `backend/.env` con su origen exacto.
 
 La API actual no implementa autenticación; no la publiques abierta a internet
 con datos reales sin añadir controles de acceso.
+
+## Pruebas automatizadas
+
+### Backend
+```powershell
+Set-Location backend
+npm test
+
+## Enlaces del proyecto
+
+- **Aplicación desplegada (Frontend en Vercel):** https://api-control-stock-ia.vercel.app
+- **API desplegada (Backend en Render):** https://api-controlstock-ia.onrender.com
+- **Endpoint de productos:** https://api-controlstock-ia.onrender.com/api/productos
+- **Repositorio en GitHub:** https://github.com/francocasas210403-pixel/Api-ControlStock-IA
+- **Tablero Trello:** https://trello.com/b/GtHf8rWC/control-de-stock-integrador-ia

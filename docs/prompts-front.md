@@ -30,3 +30,8 @@ AJUSTES REALIZADOS
 
 
 Apruebo el plan con un ajuste: en LowStockAlerts.jsx mostrá claramente el déficit de unidades faltantes respecto al stock mínimo para facilitar la lectura de urgencia, y mantené la actualización automática de inventario y alertas tras cada venta o reposición.
+
+
+
+
+Revisa el código generado en backend/ como revisor crítico: verificá si falta CORS habilitado para el frontend, si se valida correctamente el formato de ObjectId inválido (CastError de Mongoose para devolver 400 o 404 en lugar de 500), y generá el archivo docs/api.md con todos los endpoints, parámetros, códigos HTTP y ejemplos de request/response.

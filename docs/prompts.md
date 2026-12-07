@@ -34,3 +34,9 @@ Plan revisado y aprobado con estos ajustes:
 2. En el router, declarar `GET /api/productos/bajo-stock` antes de las rutas con `:id` para evitar conflictos de Express.
 3. Para los tests de integración, usar `mongodb-memory-server` (o la base de test aislada que propusiste) para que `npm test` corra rápido y sin tocar datos reales.
 4. Te autorizo a instalar las dependencias propuestas en `backend/` y generar toda la implementación + tests de integración.
+
+
+
+Chequea porque no se conectan el Back con el Front al correr en localhost. "No se pudo completar la operaciónFalta configurar VITE_API_URL para conectar con el servidor." esto tira el front end
+
+
